@@ -96,6 +96,13 @@
       },
       "path": ".",
       "sync_enabled": true
+    },
+    {
+      "workspace_id": "1f4fe869-99a7-4f9b-b8dc-929915a1099e",
+      "skill_id": "6e438988-e6dd-4249-96c3-072551cfbbb3",
+      "repository": { "id": "1486517043", "name": "video-template-for-product-launch", "branch": "main" },
+      "path": ".",
+      "sync_enabled": true
     }
   ]
 }
