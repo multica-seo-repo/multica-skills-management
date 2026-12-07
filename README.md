@@ -44,7 +44,7 @@ Series topic: `content-publishing`. All repositories share `multica` and `conten
 | Upload ready HTML article fragments with an explicit title and selected featured image to WordPress as verified drafts using project-local credentials | [blog-upload-v2](https://github.com/multica-seo-repo/blog-upload-v2) | Confirmed binding and published snapshot |
 | Write a finished article TXT with meta title and meta description from a completed brief or outline | [blog-writing-from-brief](https://github.com/multica-seo-repo/blog-writing-from-brief) | Confirmed binding and published snapshot |
 | Insert finished article TXT and metadata into a supplied brief DOCX while preserving unrelated content | [filling-article-to-brief](https://github.com/multica-seo-repo/filling-article-to-brief) | Confirmed binding and published snapshot |
-| Produce editable product-launch videos and rendered MP4s from a product repository, UI, brief or reference | [video-template-for-product-launch](https://github.com/multica-seo-repo/video-template-for-product-launch) | Confirmed binding and published snapshot |
+| Produce editable product-launch videos and rendered MP4s, with a long-form intro workflow and an English brief template | [video-template-for-product-launch](https://github.com/multica-seo-repo/video-template-for-product-launch) | Confirmed binding and published snapshot |
 
 Each complete skill package lives in its independent repository. This catalog contains navigation and publishing bindings.
 
