@@ -103,6 +103,17 @@
       "repository": { "id": "1486517043", "name": "video-template-for-product-launch", "branch": "main" },
       "path": ".",
       "sync_enabled": true
+    },
+    {
+      "workspace_id": "1f4fe869-99a7-4f9b-b8dc-929915a1099e",
+      "skill_id": "085c97be-3abe-4cc4-a3e7-d35b343d6c4c",
+      "repository": {
+        "id": "1488137334",
+        "name": "onsite-audit-technical",
+        "branch": "main"
+      },
+      "path": ".",
+      "sync_enabled": true
     }
   ]
 }

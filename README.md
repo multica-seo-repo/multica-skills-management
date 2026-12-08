@@ -8,10 +8,10 @@ Each skill keeps its own repository, files, and Git history. This repository pro
 
 | Series | Repositories | Location |
 | --- | ---: | --- |
-| [Onsite Audit](#onsite-audit) | 9 | multica-seo-repo |
+| [Onsite Audit](#onsite-audit) | 10 | multica-seo-repo |
 | [Content Publishing](#content-publishing) | 4 | multica-seo-repo |
 
-Catalog checked against GitHub and Multica on **2026-11-05**. The Onsite Audit series contains 9 repositories in `multica-seo-repo`, all with confirmed Multica skill bindings. One additional imported skill has a confirmed binding in `firstpage-seo`.
+Catalog checked against GitHub and Multica on **2026-11-05**. At that check, the Onsite Audit series contained 9 repositories in `multica-seo-repo`, all with confirmed Multica skill bindings. One additional imported skill has a confirmed binding in `firstpage-seo`.
 
 ## Onsite Audit
 
@@ -28,6 +28,7 @@ Series topic: `onsite-audit`. The following repositories belong to this Organiza
 | Hreflang and multilingual checks | [Onsite_audit_hreflang_check](https://github.com/multica-seo-repo/Onsite_audit_hreflang_check) | Has commits |
 | Page titles, meta descriptions, headings, and images | [Onsite_content_audit_pagetitle-meta_description__heading_image](https://github.com/multica-seo-repo/Onsite_content_audit_pagetitle-meta_description__heading_image) | Has commits |
 | Audit report consolidation | [Onsite_audit_Report_Consolidator](https://github.com/multica-seo-repo/Onsite_audit_Report_Consolidator) | Has commits |
+| **Technical onsite audit**. Checks URL structure, HTTP errors and redirects, custom 404 pages, and mobile performance. | [onsite-audit-technical](https://github.com/multica-seo-repo/onsite-audit-technical) | Private, access required |
 
 ### Imported skill in firstpage-seo
 
